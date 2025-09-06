@@ -1,0 +1,11 @@
+site_name: 知能工学実験Ⅱ
+site_url: https://shiraishi-mu.github.io/ISExperimentCourse/
+
+theme:
+  name: material
+  language: ja
+
+nav:
+  - ホーム: index.md
+  - 講義資料:
+      - 第1回: lecture01.md
